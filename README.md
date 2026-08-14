@@ -6,7 +6,7 @@
 ### 👨‍💻 About Me
 
 <p align="left">
-    I am an undergraduate student at <strong>Telkom University Purwokerto</strong> and a proud graduate of the <strong>Bangkit Academy 2023</strong> program, specializing in the Mobile Development cohort.
+    Fresh Graduate at <strong>Telkom University Purwokerto</strong> and a proud graduate of the <strong>Bangkit Academy 2023</strong> program, specializing in the Mobile Development cohort.
 </p>
 <p align="left">
     While I have a strong background in Android development, I am currently passionate about diving deep into the world of <strong>Full Stack Web Development</strong>. I love building functional applications and creating seamless user experiences, whether on web or mobile platforms.
